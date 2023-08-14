@@ -1,18 +1,5 @@
 #!/usr/bin/perl -w
 
-# Copyright 2020-2022 Atle Solbakken atle@goliathdns.no / Posten Norge AS
-
-# Any use, copying, modification or distribution of this code by others than
-# representatives for Posten Norge AS or its vendors in service of Posten Norge AS
-# is not permitted. Other use, copying, modification or distribution is permitted.
-
-# By modifying this file you agree to the following terms:
-# - You will not claim copyright or ownership to any modifications or additions 
-# - All rights and ownership to any modifications or additions are credited to the
-#   original copyright holders
-# - Any modifications must immediately be presented back to the original copyright holders
-# - This full original license header must remain unchanged
-
 package main;
 
 use rrr::rrr_helper;
